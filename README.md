@@ -15,7 +15,6 @@
 
 - 📫 How to reach me **workwithsilent2@gmail.com**
 
-- ⚡ Fun fact **I don't drink coffee**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
